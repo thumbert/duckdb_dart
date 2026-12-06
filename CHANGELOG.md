@@ -3,6 +3,8 @@
 - Support more data types (lists)
 - Implement appender
 
+## 2026-12-06
+- Bump ffigen to 23.0.0
 
 ## 2026-02-20 (0.5.0)
 - Bump DuckDB to 1.4.4
